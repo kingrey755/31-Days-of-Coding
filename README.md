@@ -1,4 +1,4 @@
-##31 DAYS OF CODE##
+##31 DAYS OF CODE
 
 I coded on my iPhone 12 for 31 DAYS STRAIGHT!
 
